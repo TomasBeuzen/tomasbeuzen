@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/TomasBeuzen/tomasbeuzen/d8d14ea45fbe130d605abecffa15d30c69eb72b5/readme/avatar-header.svg" alt="Hi!">
+<img width="1400" height="472" alt="header-graphic" src="https://github.com/user-attachments/assets/41832ca6-0e99-4366-8aca-0404c7b46d14" />
 
-I'm a data scientist based in Sydney, Australia. I currently work in the renewable energy sector, but have experience in research, teaching, and consulting in various fields including data science, coastal engineering, and climate science. I'm fascinated with the natural and engineered world, and how data science can be used to solve problems in these domains. I also enjoy developing open-source, educational data science material. Here's some material I've come up with so far:
+I'm a data scientist and AI engineer based in Sydney, Australia. I currently work in the renewable energy sector, but have experience in research, teaching, and consulting in various fields including data science, coastal engineering, and climate science. I'm fascinated with the natural and engineered world, and how data science can be used to solve problems in these domains. I also enjoy developing open-source, educational data science material. Here's some material I've come up with so far:
 
 - [Python Packaging book](https://py-pkgs.org)
 - [Python Programming for Data Science](https://www.tomasbeuzen.com/python-programming-for-data-science/README.html)
